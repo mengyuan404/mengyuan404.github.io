@@ -30,6 +30,25 @@ My research interests lie in Multimedia Edge Intelligence, especially in model c
 
 # 📝 Publications 
 
+* Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity
+
+  Hanyun Cui, Fansen Meng, **Yuan Meng**, Yufeng Yao, Kangye Ji, Zhi Wang
+
+  *The Forty-First AAAI Conference on Artificial Intelligence (AAAI) 2027*
+
+* Real-Time VLAs with World Model Foresight
+
+  Kangye Ji, Lei Bai, Huanan Liu, Ye Li, Hanyun Cui, Liuyang Song, Chenglei Wu, Hongbo Zhang, **Yuan Meng**, Zhi Wang
+
+  *The Forty-First AAAI Conference on Artificial Intelligence (AAAI) 2027*
+
+* SciIF: Benchmarking Scientific Instruction Following Towards Rigorous Scientific Intelligence
+
+  Encheng Su, Jianyu Wu, Lintao Wang, Pengze Li, Aoran Wang, Jinouwen Zhang, Yizhou Wang, **Yuan Meng**, Xinzhu Ma, Chen Tang, Houqiang Li, SHIXIANG TANG
+
+  *The Forty-First AAAI Conference on Artificial Intelligence (AAAI) 2027*
+
+  
 * [ElegantVLA: Learning When to Think for Efficient Vision-Language-Action Models](https://arxiv.org/abs/2605.29438)
   
   Ye Li, Huanan Liu, Kangye Ji, **Yuan Meng**, Jiajun Fan, Yuansong Wang, Shiyu Qin, Chenglei Wu, Shu-Tao Xia, Zhi Wang
