@@ -17,9 +17,12 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
+# About Me
+
 I am an Assitant Professor at the Department of Computer Science and Technology, Tsinghua University, China, working together with [Prof. Wenwu Zhu](https://www.cs.tsinghua.edu.cn/info/1116/3529.htm). 
 I was a postdoc Scholar at CS Department of Tsinghua University, advised by [Prof. Peng Cui](https://pengcui.thumedialab.com/) and [Prof. Wenwu Zhu](https://www.cs.tsinghua.edu.cn/info/1116/3529.htm).
 I obtained my Ph.D. degree from CS Department of Tsinghua University, supervised by [Prof. Dan Pei](https://netman.aiops.org/~peidan/) in 2016.
+
 My research interests lie in Multimedia Edge Intelligence, especially in model compression, model quantization, and lightweight model generalization with causal methods. 
 
 
@@ -29,6 +32,8 @@ My research interests lie in Multimedia Edge Intelligence, especially in model c
 
 
 # 📝 Publications 
+
+## 2027
 
 * Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity
 
@@ -48,7 +53,8 @@ My research interests lie in Multimedia Edge Intelligence, especially in model c
 
   *The Forty-First AAAI Conference on Artificial Intelligence (AAAI) 2027*
 
-  
+## 2026
+
 * [ElegantVLA: Learning When to Think for Efficient Vision-Language-Action Models](https://arxiv.org/abs/2605.29438)
   
   Ye Li, Huanan Liu, Kangye Ji, **Yuan Meng**, Jiajun Fan, Yuansong Wang, Shiyu Qin, Chenglei Wu, Shu-Tao Xia, Zhi Wang
@@ -102,6 +108,8 @@ My research interests lie in Multimedia Edge Intelligence, especially in model c
   Yang Yao, Xin Wang, **Yuan Meng**, Zeyang Zhang, Hong Mei, Wenwu Zhu
 
   *The Web Conference (WWW) 2026*
+
+## 2025 and earlier
 
 * [PRANCE: Joint Token-Optimization and Structural Channel-Pruning for Adaptive ViT Inference](https://arxiv.org/pdf/2407.05010)
   
