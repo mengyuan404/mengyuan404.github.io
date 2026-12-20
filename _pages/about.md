@@ -30,25 +30,16 @@ My research interests lie in Multimedia Edge Intelligence, especially in model c
 
 
 
-# Research Highlights
+# Recent Work
 
-### TS-DP
+Figures are shown where available. Full citations and links are listed below.
 
-![TS-DP framework with a diffusion policy, lightweight drafter and scheduler](/images/ts-dp-framework.png)
+<style>.recent-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem}.recent-card{border:1px solid #e4eaea;border-radius:10px;overflow:hidden;background:#fff}.recent-media{aspect-ratio:16/9;background:#f6f8f8;display:flex;align-items:center;justify-content:center}.recent-media img{width:100%;height:100%;object-fit:contain}.recent-label{padding:.7rem .8rem;font-size:.9rem;line-height:1.35}.recent-label a{font-size:.8rem}</style>
 
-Reinforcement speculative decoding for temporal adaptive diffusion policy acceleration.
+## 2027
 
-[Paper](https://arxiv.org/abs/2512.15773) · [Code & figure source](https://github.com/ChildTang/TS-DP)
-
-### SP-VLA
-
-![SP-VLA overview showing joint model scheduling and token pruning](/images/sp-vla-overview.png)
-
-Joint model scheduling and token pruning for vision-language-action models.
-
-[Code & figure source](https://github.com/ChildTang/SP-VLA)
-
-
+<div class="recent-grid"><article class="recent-card"><div class="recent-media"></div><div class="recent-label">RealtimeWAM: How Fast Can I Run My World Action Model?</div></article><article class="recent-card"><div class="recent-media"></div><div class="recent-label">S³-VLA: Visual Self-Grounding for Vision-Language-Action Policies</div></article><article class="recent-card"><div class="recent-media"></div><div class="recent-label">Rethinking Calibration for Vision-Language Model Weight Pruning</div></article><article class="recent-card"><div class="recent-media"></div><div class="recent-label">Real-Time VLAs with World Model Foresight</div></article><article class="recent-card"><div class="recent-media"></div><div class="recent-label">SciIF: Benchmarking Scientific Instruction Following Towards Rigorous Scientific Intelligence</div></article></div>
+<h2>2026</h2><div class="recent-grid"><article class="recent-card"><div class="recent-media"></div><div class="recent-label">ElegantVLA</div></article><article class="recent-card"><div class="recent-media"></div><div class="recent-label">MM-DyGraph</div></article><article class="recent-card"><div class="recent-media"><img src="/images/ts-dp-framework.png" alt="TS-DP framework" loading="lazy"></div><div class="recent-label">TS-DP</div></article><article class="recent-card"><div class="recent-media"><img src="https://raw.githubusercontent.com/ky-ji/SAG/main/figure/method.png" alt="Sparse ActionGen architecture" loading="lazy"></div><div class="recent-label">Sparse ActionGen</div></article><article class="recent-card"><div class="recent-media"></div><div class="recent-label">Test-time Sparsity</div></article><article class="recent-card"><div class="recent-media"></div><div class="recent-label">Block-wise Adaptive Caching</div></article><article class="recent-card"><div class="recent-media"><img src="/images/sp-vla-overview.png" alt="SP-VLA architecture" loading="lazy"></div><div class="recent-label">SP-VLA</div></article><article class="recent-card"><div class="recent-media"></div><div class="recent-label">Adaptive Mixture of Disentangled Experts for Dynamic Graph OOD</div></article><article class="recent-card"><div class="recent-media"></div><div class="recent-label">Disentangled Graph LLM for Molecule Graph Editing</div></article></div><h2>Demo</h2><p>Sparse ActionGen: real-robot task demonstration (90% pruning). <a href="https://sparse-actiongen.github.io/#demos">Project demos</a></p><video controls preload="none" style="width:100%;max-width:620px" src="https://sparse-actiongen.github.io/demos/SAG%2090%20-%2001.mp4">Video: Sparse ActionGen real-robot task demo</video>
 
 # 📝 Publications 
 
