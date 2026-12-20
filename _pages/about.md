@@ -49,23 +49,23 @@ My research interests lie in Multimedia Edge Intelligence, especially in model c
 
 
 
-* [Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity](https://arxiv.org/abs/2612.15336)
+* [Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity](https://arxiv.org/abs/2612.15336) [Code](https://github.com/ZzzzzzHhhhhhh/Rethinking-VLM-Calibration)
 
   Hanyun Cui, Fansen Meng, **Yuan Meng**, Yufeng Yao, Kangye Ji, Zhi Wang
 
-  *The Forty-First AAAI Conference on Artificial Intelligence (AAAI) 2027* [Code](https://github.com/ZzzzzzHhhhhhh/Rethinking-VLM-Calibration)
+  *The Forty-First AAAI Conference on Artificial Intelligence (AAAI) 2027* 
 
-* [Real-Time VLAs with World Model Foresight](https://arxiv.org/abs/2612.17132)
+* [Real-Time VLAs with World Model Foresight](https://arxiv.org/abs/2612.17132) [Code](https://github.com/ky-ji/WM4VLA)
 
   Kangye Ji, Lei Bai, Huanan Liu, Ye Li, Hanyun Cui, Liuyang Song, Chenglei Wu, Hongbo Zhang, **Yuan Meng**, Zhi Wang
 
-  *The Forty-First AAAI Conference on Artificial Intelligence (AAAI) 2027* [Code](https://github.com/ky-ji/WM4VLA)
+  *The Forty-First AAAI Conference on Artificial Intelligence (AAAI) 2027* 
 
-* [SciIF: Benchmarking Scientific Instruction Following Towards Rigorous Scientific Intelligence](https://arxiv.org/abs/2601.04770)
+* [SciIF: Benchmarking Scientific Instruction Following Towards Rigorous Scientific Intelligence](https://arxiv.org/abs/2601.04770) [Code](https://github.com/suencgo/SciIF)
 
   Encheng Su, Jianyu Wu, Lintao Wang, Pengze Li, Aoran Wang, Jinouwen Zhang, Yizhou Wang, **Yuan Meng**, Xinzhu Ma, Chen Tang, Houqiang Li, SHIXIANG TANG
 
-  *The Forty-First AAAI Conference on Artificial Intelligence (AAAI) 2027* [Code](https://github.com/suencgo/SciIF)
+  *The Forty-First AAAI Conference on Artificial Intelligence (AAAI) 2027* 
 
 ## 2026
 
@@ -75,43 +75,43 @@ My research interests lie in Multimedia Edge Intelligence, especially in model c
   
   *The Annual Conference on Neural Information Processing Systems (NeurIPS) 2026*
 
-* [MM-DyGraph: A Dataset, Benchmark, and Model for Multimodal Dynamic Graphs]()
+* [MM-DyGraph: A Dataset, Benchmark, and Model for Multimodal Dynamic Graphs]() [Code](https://github.com/LeslieWu999/mm-dygraph)
   
   Zongyuan Wu, Pengjie Wang, Lingshan Chen, Tianhang Wan, **Yuan Meng**, Xin Wang, Ling Feng, Wenwu Zhu
   
   *The Annual Conference on Neural Information Processing Systems (NeurIPS) 2026*
 
-* [TS-DP: Reinforcement Speculative Decoding For Temporal Adaptive Diffusion Policy Acceleration](https://arxiv.org/abs/2512.15773)
+* [TS-DP: Reinforcement Speculative Decoding For Temporal Adaptive Diffusion Policy Acceleration](https://arxiv.org/abs/2512.15773) [Code](https://github.com/ChildTang/TS-DP)
   
   Ye Li, Jiahe Feng, **Yuan Meng**, Kangye Ji, Chen Tang, Jiajun Fan, Xinwan Wen, Jiawei Li, Wenwu Zhu, Shu-Tao Xia, Xin Wang, Zhi Wang
   
   *IEEE Transactions on Multimedia (TMM) 2026*
 
-* [Sparse ActionGen: Accelerating Diffusion Policy with Real-time Pruning](https://arxiv.org/pdf/2601.12894)
+* [Sparse ActionGen: Accelerating Diffusion Policy with Real-time Pruning](https://arxiv.org/pdf/2601.12894) [Code](https://github.com/ky-ji/SAG)
   
   Kangye Ji, Jianbo Zhou, **Yuan Meng**, Ye Li, Hanyun Cui, Zhi Wang
   
   *International Conference on Machine Learning (ICML) 2026*
 
-* [Test-time Sparsity for Extreme Fast Action Diffusion](https://arxiv.org/abs/2605.13316)
+* [Test-time Sparsity for Extreme Fast Action Diffusion](https://arxiv.org/abs/2605.13316) [Code](https://github.com/ky-ji/Test-time-Sparsity)
   
   Kangye Ji, **Yuan Meng**, Jianbo Zhou, Ye Li, Chen Tang, Zhi Wang
   
   *IEEE Conference on Computer Vision and Pattern Recognition (CVPR) 2026*
 
-* [Block-wise adaptive caching for accelerating diffusion policy](https://arxiv.org/pdf/2506.13456)
+* [Block-wise adaptive caching for accelerating diffusion policy](https://arxiv.org/pdf/2506.13456) [Code](https://github.com/ky-ji/BAC)
   
   Kangye Ji, **Yuan Meng**, Hanyun Cui, Ye Li, Shengjia Hua, Lei Chen, Zhi Wang
   
   *International Conference on Learning Representations (ICLR) 2026*
 
-* [Sp-vla: A joint model scheduling and token pruning approach for vla model acceleration](https://arxiv.org/pdf/2506.12723)
+* [Sp-vla: A joint model scheduling and token pruning approach for vla model acceleration](https://arxiv.org/pdf/2506.12723) [Code](https://github.com/ChildTang/SP-VLA)
   
   Ye Li, **Yuan Meng**, Zewen Sun, Kangye Ji, Chen Tang, Jiajun Fan, Xinzhu Ma, Shutao Xia, Zhi Wang, Wenwu Zhu
 
   *International Conference on Learning Representations (ICLR) 2026*
 
-* [Adaptive Mixture of Disentangled Experts for Dynamic Graph Out-of-Distribution Generalization]()
+* [Adaptive Mixture of Disentangled Experts for Dynamic Graph Out-of-Distribution Generalization]() [Code](https://github.com/haibo12/AdaMix)
   
   Haibo Chen, Xin Wang, Guanheng Chen, **Yuan Meng**, Haoyang Li, Yang Yao, Zeyang Zhang, Zhiqiang Zhang, Jun Zhou, Ling Feng, Wenwu Zhu
 
@@ -125,33 +125,33 @@ My research interests lie in Multimedia Edge Intelligence, especially in model c
 
 ## 2025 and earlier
 
-* [PRANCE: Joint Token-Optimization and Structural Channel-Pruning for Adaptive ViT Inference](https://arxiv.org/pdf/2407.05010)
+* [PRANCE: Joint Token-Optimization and Structural Channel-Pruning for Adaptive ViT Inference](https://arxiv.org/pdf/2407.05010) [Code](https://github.com/ChildTang/PRANCE)
   
   Ye Li, Chen Tang, **Yuan Meng**, Jiajun Fan, Zenghao Chai, Xinzhu Ma, Zhi Wang, Wenwu Zhu
 
   *Transactions on Pattern Analysis and Machine Intelligence (T-PAMI) 2025*
 
-* [CPRet: A Dataset, Benchmark, and Model for Retrieval in Competitive Programmin](https://arxiv.org/pdf/2505.12925)
+* [CPRet: A Dataset, Benchmark, and Model for Retrieval in Competitive Programmin](https://arxiv.org/pdf/2505.12925) [Code](https://github.com/coldchair/CPRet)
   
   Han Deng, **Yuan Meng**, Shixiang Tang, Wanli Ouyang, Xinzhu Ma
 
   *The Thirty-ninth Annual Conference on Neural Information Processing Systems (NeurIPS) 2025*
 
-* [Q-dit: Accurate post-training quantization for diffusion transformers](https://arxiv.org/pdf/2406.17343)
+* [Q-dit: Accurate post-training quantization for diffusion transformers](https://arxiv.org/pdf/2406.17343) [Code](https://github.com/Juanerx/Q-DiT)
   
   Lei Chen, **Yuan Meng**, Chen Tang, Xinzhu Ma, Jingyan Jiang, Xin Wang, Zhi Wang, Wenwu Zhu
 
   *IEEE Conference on Computer Vision and Pattern Recognition (CVPR) 2025*
 
 
-* [CATP-LLM: Empowering Large Language Models for Cost-Aware Tool Planning](https://arxiv.org/pdf/2411.16313?)
+* [CATP-LLM: Empowering Large Language Models for Cost-Aware Tool Planning](https://arxiv.org/pdf/2411.16313?) [Code](https://github.com/duowuyms/OpenCATP-LLM)
   
   Duo Wu, Jinghe Wang, **Yuan Meng**, Yanning Zhang, Le Sun, Zhi Wang
 
   *International Conference on Computer Vision (ICCV) 2025*
 
 
-* [JAQ: Joint Efficient Architecture Design and Low-Bit Quantization with Hardware-Software Co-Exploration](https://arxiv.org/pdf/2501.05339?)
+* [JAQ: Joint Efficient Architecture Design and Low-Bit Quantization with Hardware-Software Co-Exploration](https://arxiv.org/pdf/2501.05339?) [Code](https://github.com/wmz-max/JAQ)
   
   Mingzi Wang, **Yuan Meng**, Chen Tang, Weixiang Zhang, Yijian Qin, Yang Yao, Yingxin Li, Tongtong Feng, Xin Wang, Xun Guan, Zhi Wang, Wenwu Zhu
 
@@ -190,7 +190,7 @@ My research interests lie in Multimedia Edge Intelligence, especially in model c
   *Proceedings of the 30th ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD), 2024*
 
 
-* [Retraining-free Model Quantization via One-Shot Weight-Coupling Learning](https://arxiv.org/pdf/2401.01543.pdf)
+* [Retraining-free Model Quantization via One-Shot Weight-Coupling Learning](https://arxiv.org/pdf/2401.01543.pdf) [Code](https://github.com/1hunters/retraining-free-quantization)
   
   Chen Tang, **Yuan Meng**, Jiacheng Jiang, Shuzhao Xie, Rongwei Lu, Xinzhu Ma, Zhi Wang, Wenwu Zhu
 
@@ -241,13 +241,13 @@ My research interests lie in Multimedia Edge Intelligence, especially in model c
   
   *Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV) 2023*
 
-* [TIVA-KG: A multimodal knowledge graph with text, image, video and audio](https://dl.acm.org/doi/pdf/10.1145/3581783.3612266)
+* [TIVA-KG: A multimodal knowledge graph with text, image, video and audio](https://dl.acm.org/doi/pdf/10.1145/3581783.3612266) [Code](https://github.com/Darkbblue/tiva-kg)
 
   Xin Wang, Benyuan Meng, Hong Chen, **Yuan Meng**, Ke Lv, Wenwu Zhu
   
   *Proceedings of the 31st ACM International Conference on Multimedia (ACM MM) 2023*
 
-* [Causal Discovery in Temporal Domain from Interventional Data](https://dl.acm.org/doi/pdf/10.1145/3583780.3615177)
+* [Causal Discovery in Temporal Domain from Interventional Data](https://dl.acm.org/doi/pdf/10.1145/3583780.3615177) [Code](https://github.com/lpwpower/TECDI)
 
   Peiwen Li, **Yuan Meng**, Xin Wang, Fang Shen, Yue Li, Jialong Wang, Wenwu Zhu
   
@@ -286,7 +286,7 @@ My research interests lie in Multimedia Edge Intelligence, especially in model c
   
   *IEEE International Conference on Multimedia and Expo (ICME) 2019*
 
-* [FUSO: Fast Multi-Path Loss Recovery for Data Center Networks](https://netman.aiops.org/wp-content/uploads/2019/12/Causal_Analysis_of_the_Unsatisfying_Experience_in_Realtime_Mobile_Multiplayer_Games_in_the_Wild.pdf)
+* [FUSO: Fast Multi-Path Loss Recovery for Data Center Networks](https://ieeexplore.ieee.org/document/8358067/) [Code](https://github.com/1989chenguo/FUSO)
 
   Guo Chen, Yuanwei Lu, **Yuan Meng**, Bojie Li, Kun Tan, Dan Pei, Peng Cheng, Layong Luo, Yongqiang Xiong, Xiaoliang Wang, Youjian Zhao
   
@@ -322,7 +322,7 @@ My research interests lie in Multimedia Edge Intelligence, especially in model c
   
   *IEEE International Conference on Computer Communications (INFOCOM) 2016*
 
-* [Fast and cautious: Leveraging multi-path diversity for transport loss recovery in data centers](https://www.usenix.org/system/files/conference/atc16/atc16_paper_chen.pdf)
+* [Fast and cautious: Leveraging multi-path diversity for transport loss recovery in data centers](https://www.usenix.org/system/files/conference/atc16/atc16_paper_chen.pdf) [Code](https://github.com/1989chenguo/FUSO)
 
   Guo Chen, Yuanwei Lu, **Yuan Meng**, Bojie Li, Kun Tan, Dan Pei, Peng Cheng, Layong Larry Luo, Yongqiang Xiong, Xiaoliang Wang, Youjian Zhao
   
