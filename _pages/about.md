@@ -30,6 +30,25 @@ My research interests lie in Multimedia Edge Intelligence, especially in model c
 
 
 
+# Research Highlights
+
+### TS-DP
+
+![TS-DP framework with a diffusion policy, lightweight drafter and scheduler](/images/ts-dp-framework.png)
+
+Reinforcement speculative decoding for temporal adaptive diffusion policy acceleration.
+
+[Paper](https://arxiv.org/abs/2512.15773) · [Code & figure source](https://github.com/ChildTang/TS-DP)
+
+### SP-VLA
+
+![SP-VLA overview showing joint model scheduling and token pruning](/images/sp-vla-overview.png)
+
+Joint model scheduling and token pruning for vision-language-action models.
+
+[Code & figure source](https://github.com/ChildTang/SP-VLA)
+
+
 
 # 📝 Publications 
 
