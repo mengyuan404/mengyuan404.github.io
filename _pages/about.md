@@ -53,19 +53,19 @@ My research interests lie in Multimedia Edge Intelligence, especially in model c
 
   Hanyun Cui, Fansen Meng, **Yuan Meng**, Yufeng Yao, Kangye Ji, Zhi Wang
 
-  *The Forty-First AAAI Conference on Artificial Intelligence (AAAI) 2027*
+  *The Forty-First AAAI Conference on Artificial Intelligence (AAAI) 2027* [Code](https://github.com/ZzzzzzHhhhhhh/Rethinking-VLM-Calibration)
 
 * [Real-Time VLAs with World Model Foresight](https://arxiv.org/abs/2612.17132)
 
   Kangye Ji, Lei Bai, Huanan Liu, Ye Li, Hanyun Cui, Liuyang Song, Chenglei Wu, Hongbo Zhang, **Yuan Meng**, Zhi Wang
 
-  *The Forty-First AAAI Conference on Artificial Intelligence (AAAI) 2027*
+  *The Forty-First AAAI Conference on Artificial Intelligence (AAAI) 2027* [Code](https://github.com/ky-ji/WM4VLA)
 
 * [SciIF: Benchmarking Scientific Instruction Following Towards Rigorous Scientific Intelligence](https://arxiv.org/abs/2601.04770)
 
   Encheng Su, Jianyu Wu, Lintao Wang, Pengze Li, Aoran Wang, Jinouwen Zhang, Yizhou Wang, **Yuan Meng**, Xinzhu Ma, Chen Tang, Houqiang Li, SHIXIANG TANG
 
-  *The Forty-First AAAI Conference on Artificial Intelligence (AAAI) 2027*
+  *The Forty-First AAAI Conference on Artificial Intelligence (AAAI) 2027* [Code](https://github.com/suencgo/SciIF)
 
 ## 2026
 
