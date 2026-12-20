@@ -49,19 +49,19 @@ My research interests lie in Multimedia Edge Intelligence, especially in model c
 
 
 
-* Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity
+* [Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity](https://arxiv.org/abs/2612.15336)
 
   Hanyun Cui, Fansen Meng, **Yuan Meng**, Yufeng Yao, Kangye Ji, Zhi Wang
 
   *The Forty-First AAAI Conference on Artificial Intelligence (AAAI) 2027*
 
-* Real-Time VLAs with World Model Foresight
+* [Real-Time VLAs with World Model Foresight](https://arxiv.org/abs/2612.17132)
 
   Kangye Ji, Lei Bai, Huanan Liu, Ye Li, Hanyun Cui, Liuyang Song, Chenglei Wu, Hongbo Zhang, **Yuan Meng**, Zhi Wang
 
   *The Forty-First AAAI Conference on Artificial Intelligence (AAAI) 2027*
 
-* SciIF: Benchmarking Scientific Instruction Following Towards Rigorous Scientific Intelligence
+* [SciIF: Benchmarking Scientific Instruction Following Towards Rigorous Scientific Intelligence](https://arxiv.org/abs/2601.04770)
 
   Encheng Su, Jianyu Wu, Lintao Wang, Pengze Li, Aoran Wang, Jinouwen Zhang, Yizhou Wang, **Yuan Meng**, Xinzhu Ma, Chen Tang, Houqiang Li, SHIXIANG TANG
 
