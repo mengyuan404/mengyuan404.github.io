@@ -35,6 +35,20 @@ My research interests lie in Multimedia Edge Intelligence, especially in model c
 
 ## 2027
 
+* [RealtimeWAM: How Fast Can I Run My World Action Model?](https://openreview.net/forum?id=1HoCW1Oag2&noteId=hfvs2g20VW)<br>Huanan Liu, Ye Li, Kangye Ji, Xiaoyu Chen, Hanyun Cui, Yutian Shen, **Yuan Meng**, Chenglei Wu, Jingyan Jiang, Bo Li, Zhi Wang<br>*The Fifteenth International Conference on Learning Representations (ICLR) 2027*
+
+* [S³-VLA: Visual Self-Grounding for Vision-Language-Action Policies](https://openreview.net/forum?id=KvnInP7Vy6&noteId=8CcAiA3IgA)
+
+
+
+  Kangye Ji, Lei Bai, Zhibo WANG, Hanyun Cui, Boxue Yang, Ye Li, Chenglei Wu, **Yuan Meng**, Zhi Wang
+
+
+
+    *The Fifteenth International Conference on Learning Representations (ICLR) 2027*
+
+
+
 * Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity
 
   Hanyun Cui, Fansen Meng, **Yuan Meng**, Yufeng Yao, Kangye Ji, Zhi Wang
