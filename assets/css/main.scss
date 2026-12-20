@@ -107,3 +107,28 @@ h1:before, .anchor:before {
     background-color: #00369f;
     font-size: .8em;
 }
+/* Homepage refresh */
+body { background: #f4f7f8; color: #27394a; }
+.masthead { background: #fff; border-bottom: 1px solid #dce6e9; }
+.greedy-nav { background: transparent; }
+.greedy-nav a { color: #304959; }
+.greedy-nav a:hover { color: #087d82; }
+#main { max-width: 1200px; padding-top: 2.25em; }
+.sidebar { background: #fff; border: 1px solid #dce7e9; border-radius: 16px; padding: 1.4em; box-shadow: 0 8px 30px rgba(24, 57, 70, .05); }
+.author__avatar img { border: 4px solid #e2f0f0; }
+.author__name { color: #173640; }
+.author__bio { line-height: 1.6; }
+.author__urls a { color: #315b64; }
+.page__content { background: #fff; border: 1px solid #dce7e9; border-radius: 16px; padding: 2em 2.25em; box-shadow: 0 8px 30px rgba(24, 57, 70, .05); }
+.page__content h1 { color: #183b46; font-size: 1.65em; margin: 0 0 .7em; padding-bottom: .35em; border-bottom: 2px solid #dceced; }
+.page__content h1 ~ h1 { margin-top: 1.7em; }
+.page__content h2 { color: #117479; font-size: 1.05em; letter-spacing: .04em; margin: 1.8em 0 .4em; }
+.page__content p { line-height: 1.7; }
+.page__content a { color: #126e79; text-decoration-color: #a8cfd1; text-underline-offset: 3px; }
+.page__content a:hover { color: #084752; text-decoration-color: currentColor; }
+.page__content ul { list-style: none; padding-left: 0; }
+.page__content ul > li { border-bottom: 1px solid #e7eff0; padding: .85em 0; line-height: 1.6; }
+.page__content ul > li > a:first-child, .page__content ul > li > p:first-child > a:first-child { font-weight: 650; }
+.page__content ul > li p { margin: .3em 0; }
+.page__footer { background: #eaf1f2; border-top: 1px solid #dce7e9; }
+@media (max-width: 767px) { #main { padding-top: 1em; } .sidebar { margin-bottom: 1em; } .page__content { padding: 1.35em; } }
